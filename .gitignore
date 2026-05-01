@@ -1,0 +1,52 @@
+# Python cache / build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter runtime artifacts
+.ipynb_checkpoints/
+
+# Large experiment data, model weights, and generated results
+*.csv
+*.mat
+*.npy
+*.pt
+*.pth
+*.pkl
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# Project data/output directory contents
+Data/**
+Loss_Data/**
+Model_Saved/**
+Figure/**
+result/**
+(NCLT) data_preprocessing/2012-*/
+
+# Keep documentation even when data/output directories are ignored
+!Data/README.md
+!Loss_Data/README.md
+!Model_Saved/README.md
+!Figure/README.md
+!result/README.md
